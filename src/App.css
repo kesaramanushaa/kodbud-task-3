@@ -1,0 +1,35 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: linear-gradient(135deg, #0f3460, #533483); min-height: 100vh; font-family: 'Segoe UI', sans-serif; }
+
+.app { width: 100%; display: flex; justify-content: center; align-items: flex-start; padding: 40px 20px; min-height: 100vh; }
+
+.weather-card { background: rgba(255,255,255,0.12); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.2); border-radius: 28px; padding: 40px; width: 100%; max-width: 520px; color: white; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+
+h1 { text-align: center; font-size: 2rem; margin-bottom: 8px; }
+.subtitle { text-align: center; color: rgba(255,255,255,0.7); margin-bottom: 30px; }
+
+.search-box { display: flex; gap: 10px; margin-bottom: 20px; }
+.search-box input { flex: 1; padding: 14px 18px; border: 2px solid rgba(255,255,255,0.3); border-radius: 14px; background: rgba(255,255,255,0.15); color: white; font-size: 1rem; outline: none; }
+.search-box input::placeholder { color: rgba(255,255,255,0.6); }
+.search-box input:focus { border-color: #00d4ff; }
+.search-box button { padding: 14px 24px; background: #00d4ff; color: #1a1a2e; border: none; border-radius: 14px; font-weight: bold; font-size: 1rem; cursor: pointer; transition: transform 0.2s; }
+.search-box button:hover { transform: scale(1.05); }
+
+.error-msg { background: rgba(255,80,80,0.2); color: #ffaaaa; padding: 14px; border-radius: 12px; text-align: center; margin-bottom: 20px; }
+.loading { text-align: center; color: rgba(255,255,255,0.7); padding: 30px; }
+
+.weather-result { text-align: center; animation: fadeIn 0.5s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+.weather-icon { font-size: 5rem; margin: 10px 0; }
+.weather-result h2 { font-size: 1.6rem; margin-bottom: 8px; }
+.temp { font-size: 4rem; font-weight: 800; color: #00d4ff; margin-bottom: 4px; }
+.description { font-size: 1.1rem; color: rgba(255,255,255,0.8); margin-bottom: 28px; }
+
+.details-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+.detail-card { background: rgba(255,255,255,0.12); border-radius: 14px; padding: 16px 10px; display: flex; flex-direction: column; gap: 6px; }
+.detail-label { font-size: 0.75rem; color: rgba(255,255,255,0.65); }
+.detail-val { font-size: 1rem; font-weight: 700; }
+
+.placeholder { text-align: center; color: rgba(255,255,255,0.5); padding: 40px; }
+.placeholder p { margin-top: 16px; }
